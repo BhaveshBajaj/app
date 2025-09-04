@@ -1,0 +1,79 @@
+2025-09-05 02:58:03,382 - main - INFO - [2a69e748-1eaf-498e-a0ba-c0760ba58e87] Received document upload: October 26, 2025.docx
+2025-09-05 02:58:03,383 - main - INFO - [2a69e748-1eaf-498e-a0ba-c0760ba58e87] Creating document: October 26, 2025.docx
+2025-09-05 02:58:03,384 - services.document_processor - INFO - Using LangChain parser for application/vnd.openxmlformats-officedocument.wordprocessingml.document
+2025-09-05 02:58:03,391 - services.langchain_parsers - INFO - Parsed DOCX into 5 sections using LangChain
+2025-09-05 02:58:03,391 - services.agents.workflow_orchestrator - INFO - Starting AutoGen workflow 78d475c2-33c9-4cb9-8243-4ee350e8e1a6 for document 55c1fa9c-c603-40eb-a2c7-1f3ae073a3bc
+2025-09-05 02:58:03,392 - services.agents.workflow_orchestrator - INFO - Starting simplified full workflow for document October 26, 2025.docx
+2025-09-05 02:58:03,392 - services.agents.workflow_orchestrator - INFO - Executing summarization step
+2025-09-05 02:58:03,392 - services.agents.workflow_orchestrator - INFO - Summarization prompt length: 5014 characters
+2025-09-05 02:58:07,282 - httpx - INFO - HTTP Request: POST https://hashedinhu-openai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-02-15-preview "HTTP/1.1 200 OK"
+2025-09-05 02:58:07,295 - autogen.oai.client - WARNING - Model gpt-4o-2024-11-20 is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-05 02:58:10,882 - httpx - INFO - HTTP Request: POST https://hashedinhu-openai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-02-15-preview "HTTP/1.1 200 OK"
+2025-09-05 02:58:10,883 - autogen.oai.client - WARNING - Model gpt-4o-2024-11-20 is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-05 02:58:10,889 - services.agents.workflow_orchestrator - INFO - Executing entity extraction step
+2025-09-05 02:58:10,889 - services.agents.workflow_orchestrator - INFO - Entity extraction prompt length: 5357 characters
+2025-09-05 02:58:17,623 - httpx - INFO - HTTP Request: POST https://hashedinhu-openai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-02-15-preview "HTTP/1.1 200 OK"
+2025-09-05 02:58:17,624 - autogen.oai.client - WARNING - Model gpt-4o-2024-11-20 is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-05 02:58:24,174 - httpx - INFO - HTTP Request: POST https://hashedinhu-openai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-02-15-preview "HTTP/1.1 200 OK"
+2025-09-05 02:58:24,176 - autogen.oai.client - WARNING - Model gpt-4o-2024-11-20 is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-05 02:58:24,180 - services.agents.workflow_orchestrator - INFO - Executing validation step
+2025-09-05 02:58:30,793 - httpx - INFO - HTTP Request: POST https://hashedinhu-openai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-02-15-preview "HTTP/1.1 200 OK"
+2025-09-05 02:58:30,795 - autogen.oai.client - WARNING - Model gpt-4o-2024-11-20 is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-05 02:58:35,643 - httpx - INFO - HTTP Request: POST https://hashedinhu-openai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-02-15-preview "HTTP/1.1 200 OK"
+2025-09-05 02:58:35,644 - autogen.oai.client - WARNING - Model gpt-4o-2024-11-20 is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-05 02:58:42,602 - httpx - INFO - HTTP Request: POST https://hashedinhu-openai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-02-15-preview "HTTP/1.1 200 OK"
+2025-09-05 02:58:42,604 - autogen.oai.client - WARNING - Model gpt-4o-2024-11-20 is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-05 02:58:49,775 - httpx - INFO - HTTP Request: POST https://hashedinhu-openai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-02-15-preview "HTTP/1.1 200 OK"
+2025-09-05 02:58:49,776 - autogen.oai.client - WARNING - Model gpt-4o-2024-11-20 is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-05 02:58:49,784 - services.agents.workflow_orchestrator - INFO - Stored metrics for workflow 78d475c2-33c9-4cb9-8243-4ee350e8e1a6
+2025-09-05 02:58:49,784 - services.document_processor - INFO - Extracted 9 entities from AutoGen workflow
+2025-09-05 02:58:49,784 - services.document_processor - INFO - Extracted summary from AutoGen workflow: 449 characters
+2025-09-05 02:58:50,396 - services.document_processor - INFO - Generated embeddings for 5 sections
+2025-09-05 02:58:50,404 - main - INFO - [2a69e748-1eaf-498e-a0ba-c0760ba58e87] Document created: d570735b-7b7e-44c8-acc0-e96a5c212548
+2025-09-05 02:58:50,447 - main - INFO - [1a286d2d-738f-4dd4-9e76-afbea2dc1cfc] Getting status for document: d570735b-7b7e-44c8-acc0-e96a5c212548
+2025-09-05 02:58:50,449 - main - INFO - [75f3c47a-72e4-4b55-acf7-243887d5f8d6] Getting document: d570735b-7b7e-44c8-acc0-e96a5c212548
+2025-09-05 02:58:50,449 - main - INFO - [75f3c47a-72e4-4b55-acf7-243887d5f8d6] Attempting to parse UUID: 'd570735b-7b7e-44c8-acc0-e96a5c212548'
+2025-09-05 02:58:50,449 - main - INFO - [75f3c47a-72e4-4b55-acf7-243887d5f8d6] Successfully parsed document ID: d570735b-7b7e-44c8-acc0-e96a5c212548
+2025-09-05 02:58:56,093 - main - INFO - [7507e645-160b-4914-b9a5-50d0ae6bd560] Getting document: d570735b-7b7e-44c8-acc0-e96a5c212548
+2025-09-05 02:58:56,093 - main - INFO - [7507e645-160b-4914-b9a5-50d0ae6bd560] Attempting to parse UUID: 'd570735b-7b7e-44c8-acc0-e96a5c212548'
+2025-09-05 02:58:56,093 - main - INFO - [7507e645-160b-4914-b9a5-50d0ae6bd560] Successfully parsed document ID: d570735b-7b7e-44c8-acc0-e96a5c212548
+2025-09-05 02:58:56,141 - main - INFO - [2fc2c757-25e8-4482-a38e-d54453591aa9] Getting feedback for document: d570735b-7b7e-44c8-acc0-e96a5c212548
+2025-09-05 02:59:00,671 - main - INFO - [708c1666-9a7e-4af5-a49f-77cdc34175ce] Getting document: d570735b-7b7e-44c8-acc0-e96a5c212548
+2025-09-05 02:59:00,671 - main - INFO - [708c1666-9a7e-4af5-a49f-77cdc34175ce] Attempting to parse UUID: 'd570735b-7b7e-44c8-acc0-e96a5c212548'
+2025-09-05 02:59:00,671 - main - INFO - [708c1666-9a7e-4af5-a49f-77cdc34175ce] Successfully parsed document ID: d570735b-7b7e-44c8-acc0-e96a5c212548
+2025-09-05 02:59:00,741 - main - INFO - [f02ee292-836f-4558-8883-16d4847a630d] Getting feedback for document: d570735b-7b7e-44c8-acc0-e96a5c212548
+2025-09-05 02:59:00,770 - main - INFO - [cc8f7276-2b87-4111-8f20-1d6cd7cec9c6] Getting document: d570735b-7b7e-44c8-acc0-e96a5c212548
+2025-09-05 02:59:00,770 - main - INFO - [cc8f7276-2b87-4111-8f20-1d6cd7cec9c6] Attempting to parse UUID: 'd570735b-7b7e-44c8-acc0-e96a5c212548'
+2025-09-05 02:59:00,770 - main - INFO - [cc8f7276-2b87-4111-8f20-1d6cd7cec9c6] Successfully parsed document ID: d570735b-7b7e-44c8-acc0-e96a5c212548
+2025-09-05 02:59:00,821 - main - INFO - [23f00298-1a14-42e9-b12c-eb983d453093] Getting feedback for document: d570735b-7b7e-44c8-acc0-e96a5c212548
+2025-09-05 02:59:04,339 - main - INFO - [53689d08-208a-4835-af65-c5e4eb413047] Getting document: d570735b-7b7e-44c8-acc0-e96a5c212548
+2025-09-05 02:59:04,339 - main - INFO - [53689d08-208a-4835-af65-c5e4eb413047] Attempting to parse UUID: 'd570735b-7b7e-44c8-acc0-e96a5c212548'
+2025-09-05 02:59:04,340 - main - INFO - [53689d08-208a-4835-af65-c5e4eb413047] Successfully parsed document ID: d570735b-7b7e-44c8-acc0-e96a5c212548
+2025-09-05 02:59:06,624 - main - INFO - [3d5cbf41-dd5c-4660-9e52-7d8782c29f76] Getting document: d570735b-7b7e-44c8-acc0-e96a5c212548
+2025-09-05 02:59:06,624 - main - INFO - [3d5cbf41-dd5c-4660-9e52-7d8782c29f76] Attempting to parse UUID: 'd570735b-7b7e-44c8-acc0-e96a5c212548'
+2025-09-05 02:59:06,624 - main - INFO - [3d5cbf41-dd5c-4660-9e52-7d8782c29f76] Successfully parsed document ID: d570735b-7b7e-44c8-acc0-e96a5c212548
+2025-09-05 02:59:06,671 - main - INFO - [3768664f-cb4c-4fc6-8e5f-2f278813ed07] Getting feedback for document: d570735b-7b7e-44c8-acc0-e96a5c212548
+2025-09-05 02:59:12,867 - main - INFO - [d483c796-a0b3-47a0-a981-043f3510f185] Getting document: d570735b-7b7e-44c8-acc0-e96a5c212548
+2025-09-05 02:59:12,867 - main - INFO - [d483c796-a0b3-47a0-a981-043f3510f185] Attempting to parse UUID: 'd570735b-7b7e-44c8-acc0-e96a5c212548'
+2025-09-05 02:59:12,867 - main - INFO - [d483c796-a0b3-47a0-a981-043f3510f185] Successfully parsed document ID: d570735b-7b7e-44c8-acc0-e96a5c212548
+2025-09-05 02:59:15,639 - main - INFO - [59dbf5c7-e7c3-4ae8-9eda-8a2143b2dffe] Listing documents (status=None, page=1, page_size=10)
+2025-09-05 02:59:17,321 - main - INFO - [e3b501e1-68e2-4ca2-b4ce-ac7b7a5d93a8] Getting document: d570735b-7b7e-44c8-acc0-e96a5c212548
+2025-09-05 02:59:17,321 - main - INFO - [e3b501e1-68e2-4ca2-b4ce-ac7b7a5d93a8] Attempting to parse UUID: 'd570735b-7b7e-44c8-acc0-e96a5c212548'
+2025-09-05 02:59:17,321 - main - INFO - [e3b501e1-68e2-4ca2-b4ce-ac7b7a5d93a8] Successfully parsed document ID: d570735b-7b7e-44c8-acc0-e96a5c212548
+2025-09-05 02:59:26,483 - main - INFO - [c234267c-5839-4225-88fb-97f0d789fc72] Getting document: d570735b-7b7e-44c8-acc0-e96a5c212548
+2025-09-05 02:59:26,483 - main - INFO - [c234267c-5839-4225-88fb-97f0d789fc72] Attempting to parse UUID: 'd570735b-7b7e-44c8-acc0-e96a5c212548'
+2025-09-05 02:59:26,483 - main - INFO - [c234267c-5839-4225-88fb-97f0d789fc72] Successfully parsed document ID: d570735b-7b7e-44c8-acc0-e96a5c212548
+2025-09-05 02:59:26,599 - main - INFO - [d45690c7-723d-40d4-b7d5-aac6315f4fc8] Getting document: d570735b-7b7e-44c8-acc0-e96a5c212548
+2025-09-05 02:59:26,599 - main - INFO - [d45690c7-723d-40d4-b7d5-aac6315f4fc8] Attempting to parse UUID: 'd570735b-7b7e-44c8-acc0-e96a5c212548'
+2025-09-05 02:59:26,599 - main - INFO - [d45690c7-723d-40d4-b7d5-aac6315f4fc8] Successfully parsed document ID: d570735b-7b7e-44c8-acc0-e96a5c212548
+2025-09-05 02:59:26,645 - main - INFO - [4e19cd51-d1c7-4a09-a615-3cc49b42eaf7] Asking question about document: d570735b-7b7e-44c8-acc0-e96a5c212548
+2025-09-05 02:59:26,645 - services.langchain_qa - INFO - Starting Q&A for document d570735b-7b7e-44c8-acc0-e96a5c212548 with question: what as the date?
+2025-09-05 02:59:26,645 - services.langchain_qa - INFO - Indexing document d570735b-7b7e-44c8-acc0-e96a5c212548 for search
+2025-09-05 02:59:26,645 - services.langchain_qa - INFO - Indexing document d570735b-7b7e-44c8-acc0-e96a5c212548 with 5 sections
+2025-09-05 02:59:26,651 - services.langchain_qa - INFO - Generated embeddings for 5 sections
+2025-09-05 02:59:26,651 - services.langchain_qa - INFO - Indexed document October 26, 2025.docx with 17 chunks
+2025-09-05 02:59:26,651 - services.langchain_qa - INFO - Found 17 chunks for document d570735b-7b7e-44c8-acc0-e96a5c212548
+2025-09-05 02:59:26,703 - services.langchain_qa - INFO - Generated question embedding with 768 dimensions
+2025-09-05 02:59:26,704 - services.langchain_qa - INFO - Found 17 chunks with embeddings, 2 above similarity threshold 0.3
+2025-09-05 02:59:26,704 - services.langchain_qa - INFO - Selected top 2 results for answer generation
+2025-09-05 02:59:26,704 - services.langchain_qa - INFO - Found 2 relevant chunks for question

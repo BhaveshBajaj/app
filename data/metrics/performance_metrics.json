@@ -1,0 +1,24 @@
+{
+  "metrics": [
+    {
+      "workflow_id": "78d475c2-33c9-4cb9-8243-4ee350e8e1a6",
+      "timestamp": "2025-09-04T21:28:49.783488+00:00",
+      "metrics": {
+        "execution_time": 46.390879,
+        "workflow_type": "full",
+        "document_id": "55c1fa9c-c603-40eb-a2c7-1f3ae073a3bc",
+        "document_filename": "October 26, 2025.docx",
+        "status": "completed",
+        "agent_results_count": 3,
+        "validation_passed": true
+      }
+    }
+  ],
+  "summary": {
+    "total_workflows": 1,
+    "avg_execution_time": 46.390879,
+    "min_execution_time": 46.390879,
+    "max_execution_time": 46.390879,
+    "last_updated": "2025-09-04T21:28:49.783536+00:00"
+  }
+}
